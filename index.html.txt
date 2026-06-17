@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Local Singles Tonight</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #f02fc2 0%, #6094ea 100%);
+        }
+    </style>
+</head>
+<body class="h-screen flex items-center justify-center font-sans p-4">
+
+    <div class="bg-white/95 backdrop-blur-sm p-8 rounded-2xl shadow-2xl max-w-md w-full text-center">
+        <!-- Logo / Header -->
+        <div class="text-pink-500 text-5xl mb-2">💖</div>
+        <h1 class="text-3xl font-extrabold text-gray-800 mb-2">FlirtPulse</h1>
+        <p class="text-gray-600 font-medium mb-6">There are <span class="text-pink-500 font-bold">142 singles</span> online near your location right now.</p>
+
+        <!-- Step 1: Gender Selection -->
+        <div id="step-1" class="space-y-4">
+            <h2 class="text-xl font-semibold text-gray-700">What is your gender?</h2>
+            <button onclick="nextStep(2)" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-bold py-4 px-6 rounded-xl transition duration-200 shadow-md">
+                I am a Man 🙋‍♂️
+            </button>
+            <button onclick="nextStep(2)" class="w-full bg-purple-500 hover:bg-purple-600 text-white font-bold py-4 px-6 rounded-xl transition duration-200 shadow-md">
+                I am a Woman 🙋‍♀️
+            </button>
+        </div>
+
+        <!-- Step 2: Age Verification -->
+        <div id="step-2" class="space-y-4 hidden">
+            <h2 class="text-xl font-semibold text-gray-700">Are you over 18 years old?</h2>
+            <p class="text-xs text-gray-400">This platform contains content intended for adults only.</p>
+            <div class="flex gap-4">
+                <button onclick="redirectToOffer()" class="flex-1 bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-xl transition duration-200">
+                    YES (18+)
+                </button>
+                <button onclick="alert('You must be 18+ to enter.')" class="flex-1 bg-gray-300 hover:bg-gray-400 text-gray-700 font-bold py-4 rounded-xl transition duration-200">
+                    NO
+                </button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="mt-8 pt-4 border-t border-gray-100 text-xs text-gray-400 space-y-1">
+            <p>🔒 100% Secure & Anonymous Dating</p>
+            <p>© 2026 FlirtPulse Networks Inc.</p>
+        </div>
+    </div>
+
+    <script>
+        // আপনার ডেটিং স্মার্টলিংক বা সিপিএ অফার লিংকটি নিচে বসান
+        const MY_DATING_SMARTLINK = "https://YOUR_CPA_OFFER_OR_SMARTLINK_HERE.com";
+
+        function nextStep(step) {
+            if (step === 2) {
+                document.getElementById('step-1').classList.add('hidden');
+                document.getElementById('step-2').classList.remove('hidden');
+            }
+        }
+
+        function redirectToOffer() {
+            window.location.href = MY_DATING_SMARTLINK;
+        }
+    </script>
+</body>
+</html>
